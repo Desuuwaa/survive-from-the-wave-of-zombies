@@ -1,0 +1,40 @@
+# Bawaan Unity yang ukurannya raksasa dan tidak berguna di GitHub
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+
+# File konfigurasi Visual Studio dan IDE lainnya
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Meta files untuk file yang di-ignore
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Log system
+sysinfo.txt
+
+# Crash reports
+crashlytics-build.properties
